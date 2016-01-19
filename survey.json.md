@@ -1,6 +1,6 @@
 ```
 {
-    "title": "Tree Health",
+    "title": "OPAL Tree Health",
     "geoms": [
         "point"
     ],
@@ -106,13 +106,27 @@
             "properties": {
                 "other": false,
                 "options": [
-                    "Primary school",
-                    "Secondary school",
-                    "Youth group",
-                    "Adult volunteer group",
-                    "Friends or family",
-                    "College/university",
-                    "Other"
+                    {
+                        "value": "Primary school"
+                    },
+                    {
+                        "value": "Secondary school"
+                    },
+                    {
+                        "value": "Youth group"
+                    },
+                    {
+                        "value": "Adult volunteer group"
+                    },
+                    {
+                        "value": "Friends or family"
+                    },
+                    {
+                        "value": "College/university"
+                    },
+                    {
+                        "value": "Other"
+                    }
                 ]
             }
         },
@@ -125,9 +139,15 @@
             "properties": {
                 "other": false,
                 "options": [
-                    "No",
-                    "Yes, as part of volunteer group or society",
-                    "Yes, I work in the industry"
+                    {
+                        "value": "No"
+                    },
+                    {
+                        "value": "Yes, as part of volunteer group or society"
+                    },
+                    {
+                        "value": "Yes, I work in the industry"
+                    }
                 ]
             }
         },
@@ -140,39 +160,87 @@
             "properties": {
                 "other": false,
                 "options": [
-                    [
-                        "Street",
-                        "5a.jpg"
-                    ],
-                    [
-                        "Garden",
-                        "5b.jpg"
-                    ],
-                    [
-                        "School",
-                        "5c.jpg"
-                    ],
-                    [
-                        "Park",
-                        "5d.jpg"
-                    ],
-                    [
-                        "Open field",
-                        "5e.jpg"
-                    ],
-                    [
-                        "Hedge",
-                        "5f.jpg"
-                    ],
-                    [
-                        "Woodland edge",
-                        "5g.jpg"
-                    ],
-                    [
-                        "Inside woodland",
-                        "5h.jpg"
-                    ],
-                    "other"
+                    {
+                        "value": "Street",
+                        "image": {
+                            "src": "5a.jpg"
+                        }
+                    },
+                    {
+                        "value": "Garden",
+                        "image": {
+                            "src": "5b.jpg"
+                        }
+                    },
+                    {
+                        "value": "Street",
+                        "image": {
+                            "src": "5a.jpg"
+                        }
+                    },
+                    {
+                        "value": "Street",
+                        "image": {
+                            "src": "5a.jpg"
+                        }
+                    },
+                    {
+                        "value": "Street",
+                        "image": {
+                            "src": "5a.jpg"
+                        }
+                    },
+                    {
+                        "value": "Street",
+                        "image": {
+                            "src": "5a.jpg"
+                        }
+                    },
+                    {
+                        "value": "Garden",
+                        "image": {
+                            "src": "5b.jpg"
+                        }
+                    },
+                    {
+                        "value": "School",
+                        "image": {
+                            "src": "5c.jpg"
+                        }
+                    },
+                    {
+                        "value": "Park",
+                        "image": {
+                            "src": "5d.jpg"
+                        }
+                    },
+                    {
+                        "value": "Open field",
+                        "image": {
+                            "src": "5e.jpg"
+                        }
+                    },
+                    {
+                        "value": "Hedge",
+                        "image": {
+                            "src": "5f.jpg"
+                        }
+                    },
+                    {
+                        "value": "Woodland edge",
+                        "image": {
+                            "src": "5g.jpg"
+                        }
+                    },
+                    {
+                        "value": "Inside woodland",
+                        "image": {
+                            "src": "5h.jpg"
+                        }
+                    },
+                    {
+                        "value": "other"
+                    }
                 ]
             }
         },
@@ -185,22 +253,30 @@
             "properties": {
                 "other": false,
                 "options": [
-                    [
-                        "Grass or other plants",
-                        "6a.jpg"
-                    ],
-                    [
-                        "Bare soil",
-                        "6b.jpg"
-                    ],
-                    [
-                        "Hard surface (like pavement)",
-                        "6c.jpg"
-                    ],
-                    [
-                        "Fallen leaves",
-                        "6d.jpg"
-                    ]
+                    {
+                        "value": "Grass or other plants",
+                        "image": {
+                            "src": "6a.jpg"
+                        }
+                    },
+                    {
+                        "value": "Bare soil",
+                        "image": {
+                            "src": "6b.jpg"
+                        }
+                    },
+                    {
+                        "value": "Hard surface (like pavement)",
+                        "image": {
+                            "src": "6c.jpg"
+                        }
+                    },
+                    {
+                        "value": "Fallen leaves",
+                        "image": {
+                            "src": "6d.jpg"
+                        }
+                    }
                 ]
             }
         },
@@ -213,18 +289,24 @@
             "properties": {
                 "other": false,
                 "options": [
-                    [
-                        "A few",
-                        "7a.jpg"
-                    ],
-                    [
-                        "A lot",
-                        "7b.jpg"
-                    ],
-                    [
-                        "Ground is completely covered",
-                        "7c.jpg"
-                    ]
+                    {
+                        "value": "A few",
+                        "image": {
+                            "src": "7a.jpg"
+                        }
+                    },
+                    {
+                        "value": "A lot",
+                        "image": {
+                            "src": "7b.jpg"
+                        }
+                    },
+                    {
+                        "value": "Ground is completely covered",
+                        "image": {
+                            "src": "7c.jpg"
+                        }
+                    }
                 ]
             }
         },
@@ -236,30 +318,78 @@
             "persistent": false,
             "properties": {
                 "options": [
-                    "Alder",
-                    "Ash",
-                    "Beech",
-                    "Birch",
-                    "Cherry",
-                    "Conifers",
-                    "Crab Apple",
-                    "Elder",
-                    "Elm",
-                    "Hawthorn",
-                    "Hazel",
-                    "Hornbeam",
-                    "Horse Chestnut",
-                    "Lime",
-                    "London Plane",
-                    "Maple",
-                    "Oak",
-                    "Poplar",
-                    "Rowan",
-                    "Sweet Chestnut",
-                    "Sycamore",
-                    "Whitebeam",
-                    "Willow",
-                    "Other"
+                    {
+                        "value": "Alder"
+                    },
+                    {
+                        "value": "Ash"
+                    },
+                    {
+                        "value": "Beech"
+                    },
+                    {
+                        "value": "Birch"
+                    },
+                    {
+                        "value": "Cherry"
+                    },
+                    {
+                        "value": "Conifers"
+                    },
+                    {
+                        "value": "Crab Apple"
+                    },
+                    {
+                        "value": "Elder"
+                    },
+                    {
+                        "value": "Elm"
+                    },
+                    {
+                        "value": "Hawthorn"
+                    },
+                    {
+                        "value": "Hazel"
+                    },
+                    {
+                        "value": "Hornbeam"
+                    },
+                    {
+                        "value": "Horse Chestnut"
+                    },
+                    {
+                        "value": "Lime"
+                    },
+                    {
+                        "value": "London Plane"
+                    },
+                    {
+                        "value": "Maple"
+                    },
+                    {
+                        "value": "Oak"
+                    },
+                    {
+                        "value": "Poplar"
+                    },
+                    {
+                        "value": "Rowan"
+                    },
+                    {
+                        "value": "Sweet Chestnut"
+                    },
+                    {
+                        "value": "Sycamore"
+                    },
+                    {
+                        "value": "Whitebeam"
+                    },
+                    {
+                        "value": "Willow"
+                    },
+                    {
+                        "value": "Other"
+                    }
                 ]
             }
         },
@@ -316,10 +446,18 @@
             "properties": {
                 "other": false,
                 "options": [
-                    "Shorter than most",
-                    "Taller than most",
-                    "Same height as most",
-                    "No other trees nearby"
+                    {
+                        "value": "Shorter than most"
+                    },
+                    {
+                        "value": "Taller than most"
+                    },
+                    {
+                        "value": "Same height as most"
+                    },
+                    {
+                        "value": "No other trees nearby"
+                    }
                 ]
             }
         },
@@ -332,26 +470,36 @@
             "properties": {
                 "other": false,
                 "options": [
-                    [
-                        "Spreading",
-                        "12a.png"
-                    ],
-                    [
-                        "Oval",
-                        "12b.png"
-                    ],
-                    [
-                        "Fan",
-                        "12c.png"
-                    ],
-                    [
-                        "Column",
-                        "12d.png"
-                    ],
-                    [
-                        "Cone",
-                        "12e.png"
-                    ]
+                    {
+                        "value": "Spreading",
+                        "image": {
+                            "src": "12a.png"
+                        }
+                    },
+                    {
+                        "value": "Oval",
+                        "image": {
+                            "src": "12b.png"
+                        }
+                    },
+                    {
+                        "value": "Fan",
+                        "image": {
+                            "src": "12c.png"
+                        }
+                    },
+                    {
+                        "value": "Column",
+                        "image": {
+                            "src": "12d.png"
+                        }
+                    },
+                    {
+                        "value": "Cone",
+                        "image": {
+                            "src": "12e.png"
+                        }
+                    }
                 ]
             }
         },
@@ -364,26 +512,36 @@
             "properties": {
                 "other": false,
                 "options": [
-                    [
-                        "No leaves",
-                        "13a.jpg"
-                    ],
-                    [
-                        "25%",
-                        "13b.jpg"
-                    ],
-                    [
-                        "50%",
-                        "13c.jpg"
-                    ],
-                    [
-                        "75%",
-                        "13d.jpg"
-                    ],
-                    [
-                        "All leaves",
-                        "13e.jpg"
-                    ]
+                    {
+                        "value": "No leaves",
+                        "image": {
+                            "src": "13a.jpg"
+                        }
+                    },
+                    {
+                        "value": "25%",
+                        "image": {
+                            "src": "13b.jpg"
+                        }
+                    },
+                    {
+                        "value": "50%",
+                        "image": {
+                            "src": "13c.jpg"
+                        }
+                    },
+                    {
+                        "value": "75%",
+                        "image": {
+                            "src": "13d.jpg"
+                        }
+                    },
+                    {
+                        "value": "All leaves",
+                        "image": {
+                            "src": "13e.jpg"
+                        }
+                    }
                 ]
             }
         },
@@ -395,9 +553,13 @@
             "persistent": true,
             "properties": {
                 "other": false,
-                "radios": [
-                    "No",
-                    "Yes"
+                "options": [
+                    {
+                        "value": "No"
+                    },
+                    {
+                        "value": "Yes"
+                    }
                 ]
             }
         },
@@ -409,11 +571,19 @@
             "persistent": false,
             "properties": {
                 "other": false,
-                "radios": [
-                    "Less than a quarter of the tree",
-                    "Between one quarter and one half",
-                    "Between one half and three quarters",
-                    "More than three quarters"
+                "options": [
+                    {
+                        "value": "Less than a quarter of the tree"
+                    },
+                    {
+                        "value": "Between one quarter and one half"
+                    },
+                    {
+                        "value": "Between one half and three quarters"
+                    },
+                    {
+                        "value": "More than three quarters"
+                    }
                 ]
             }
         },
@@ -426,22 +596,30 @@
             "properties": {
                 "other": false,
                 "options": [
-                    [
-                        "Brown leaf edges",
-                        "15a.png"
-                    ],
-                    [
-                        "Brown spots",
-                        "15b.png"
-                    ],
-                    [
-                        "Leaves all brown",
-                        "15c.png"
-                    ],
-                    [
-                        "None",
-                        "15d.png"
-                    ]
+                    {
+                        "value": "Brown leaf edges",
+                        "image": {
+                            "src": "15a.png"
+                        }
+                    },
+                    {
+                        "value": "Brown spots",
+                        "image": {
+                            "src": "15b.png"
+                        }
+                    },
+                    {
+                        "value": "Leaves all brown",
+                        "image": {
+                            "src": "15c.png"
+                        }
+                    },
+                    {
+                        "value": "None",
+                        "image": {
+                            "src": "15d.png"
+                        }
+                    }
                 ]
             }
         },
@@ -454,10 +632,18 @@
             "properties": {
                 "other": false,
                 "options": [
-                    "Less than a quarter of the tree",
-                    "Between one quarter and one half",
-                    "Between one half and three quarters",
-                    "More than three quarters"
+                    {
+                        "value": "Less than a quarter of the tree"
+                    },
+                    {
+                        "value": "Between one quarter and one half"
+                    },
+                    {
+                        "value": "Between one half and three quarters"
+                    },
+                    {
+                        "value": "More than three quarters"
+                    }
                 ]
             }
         },
@@ -470,22 +656,30 @@
             "properties": {
                 "other": false,
                 "options": [
-                    [
-                        "Yellow leaf edges",
-                        "17a.png"
-                    ],
-                    [
-                        "Yellow spots",
-                        "17b.png"
-                    ],
-                    [
-                        "Leaves all yellow",
-                        "17c.png"
-                    ],
-                    [
-                        "None",
-                        "17d.png"
-                    ]
+                    {
+                        "value": "Yellow leaf edges",
+                        "image": {
+                            "src": "17a.png"
+                        }
+                    },
+                    {
+                        "value": "Yellow spots",
+                        "image": {
+                            "src": "17b.png"
+                        }
+                    },
+                    {
+                        "value": "Leaves all yellow",
+                        "image": {
+                            "src": "17c.png"
+                        }
+                    },
+                    {
+                        "value": "None",
+                        "image": {
+                            "src": "17d.png"
+                        }
+                    }
                 ]
             }
         },
@@ -498,10 +692,18 @@
             "properties": {
                 "other": false,
                 "options": [
-                    "Less than a quarter of the tree",
-                    "Between one quarter and one half",
-                    "Between one half and three quarters",
-                    "More than three quarters"
+                    {
+                        "value": "Less than a quarter of the tree"
+                    },
+                    {
+                        "value": "Between one quarter and one half"
+                    },
+                    {
+                        "value": "Between one half and three quarters"
+                    },
+                    {
+                        "value": "More than three quarters"
+                    }
                 ]
             }
         },
@@ -514,18 +716,24 @@
             "properties": {
                 "other": false,
                 "options": [
-                    [
-                        "Leaf holes: holes all the way through the leaf",
-                        "19a.png"
-                    ],
-                    [
-                        "Leaf mining: the upper and lower layers of the leaf are intact but the green tissue inside has turned brown or disappeared",
-                        "19b.png"
-                    ],
-                    [
-                        "Leaf galls: bumps and growths on leaves",
-                        "19c.png"
-                    ]
+                    {
+                        "value": "Leaf holes: holes all the way through the leaf",
+                        "image": {
+                            "src": "19a.png"
+                        }
+                    },
+                    {
+                        "value": "Leaf mining: the upper and lower layers of the leaf are intact but the green tissue inside has turned brown or disappeared",
+                        "image": {
+                            "src": "19b.png"
+                        }
+                    },
+                    {
+                        "value": "Leaf galls: bumps and growths on leaves",
+                        "image": {
+                            "src": "19c.png"
+                        }
+                    }
                 ]
             }
         },
@@ -538,13 +746,27 @@
             "properties": {
                 "other": false,
                 "options": [
-                    "Birds or birds’ nests",
-                    "Squirrels",
-                    "A large hollow in the trunk",
-                    "Moss / lichens / algae",
-                    "Ivy",
-                    "Fungi",
-                    "Other"
+                    {
+                        "value": "Birds or birds’ nests"
+                    },
+                    {
+                        "value": "Squirrels"
+                    },
+                    {
+                        "value": "A large hollow in the trunk"
+                    },
+                    {
+                        "value": "Moss / lichens / algae"
+                    },
+                    {
+                        "value": "Ivy"
+                    },
+                    {
+                        "value": "Fungi"
+                    },
+                    {
+                        "value": "Other"
+                    }
                 ]
             }
         }
