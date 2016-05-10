@@ -12,3 +12,6 @@ In order to distribute an app for TestFlight users to test, ensure you have comp
 4. Select your uploaded build followed by 'Next'
 
     [[images/Screen Shot 2016-05-10 at 16.03.29.png]]
+5. Input a description of the features you wish users to test and select 'Next'
+
+    [[images/Screen Shot 2016-05-10 at 16.09.10.png]]
