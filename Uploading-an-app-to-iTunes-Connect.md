@@ -21,3 +21,5 @@ If you have satisfied the above prerequisites, the steps required to upload are 
  
    [[images/Screen Shot 2016-05-10 at 14.54.15.png]]
 5. The Organizer window should now appear.  If now select Window > Organizer.  The top entry in this window should be the most recent build. Highlight it and select 'Validate'
+
+    [[images/Screen Shot 2016-05-10 at 14.58.12.png]]
