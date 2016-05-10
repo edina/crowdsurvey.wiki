@@ -1,0 +1,15 @@
+### Uploading an app to iTunes Connect
+
+In order to upload an app to iTunes Connect, please ensure the following:
+
+* You have an active Apple Developer account [Apple Developer Account](https://developer.apple.com/account/#/people/8UFDJCMUH2) 
+* You have the latest version of XCode installed
+* Your app has been added to [iTunes Connect](https://itunesconnect.apple.com/WebObjects/iTunesConnect.woa)
+* You have a physical iOS device attached to your machine (won't be able to perform this process without this)
+
+***
+
+If you have satisfied the above prerequisites, the steps required to upload are as follows:
+
+1. Open your project in Xcode.  Note that if your project uses [CocoaPods](https://cocoapods.org/) (i.e you can see a Podfile in the project root) ensure you open ProjectName.xcworkspace rather than ProjectName.xcodeproj, otherwise Xcode won't pick up on any external dependencies installed with pod.
+2. Build the app on the attached physical device.  This step has be be performed on a physical device - emulators should not be used.
