@@ -14,7 +14,7 @@ If you have satisfied the above prerequisites, the steps required to upload are 
    
     [[images/Screen Shot 2016-05-10 at 14.37.16.png]]
 
-3. Build the app on the attached physical device.  This step has be be performed on a physical device - emulators should not be used.  Click on the 'play' triangle as in the image below to build:
+3. Build the app on the attached physical device.  This step has be be performed on an unlocked physical device - emulators should not be used.  Click on the 'play' triangle as in the image below to build:
     
    [[images/Screen Shot 2016-05-10 at 13.55.29.png]]  
 4. 
