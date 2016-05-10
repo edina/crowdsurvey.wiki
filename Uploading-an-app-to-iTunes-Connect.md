@@ -26,3 +26,6 @@ If you have satisfied the above prerequisites, the steps required to upload are 
 6. Ensure that 'The University of Edinburgh' is selected in the next popup window and select 'Choose'
 
     [[images/Screen Shot 2016-05-10 at 15.00.40.png]]
+7. Select Validate to check for any major problems
+
+    [[images/Screen Shot 2016-05-10 at 15.02.59.png]]
