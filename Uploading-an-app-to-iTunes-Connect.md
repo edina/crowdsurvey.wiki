@@ -23,3 +23,6 @@ If you have satisfied the above prerequisites, the steps required to upload are 
 5. The Organizer window should now appear.  If now select Window > Organizer.  The top entry in this window should be the most recent build. Highlight it and select 'Validate'
 
     [[images/Screen Shot 2016-05-10 at 14.58.12.png]]
+6. Ensure that 'The University of Edinburgh' is selected in the next popup window and select 'Choose'
+
+    [[images/Screen Shot 2016-05-10 at 15.00.40.png]]
