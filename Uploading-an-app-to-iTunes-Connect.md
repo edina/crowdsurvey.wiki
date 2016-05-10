@@ -29,6 +29,6 @@ If you have satisfied the above prerequisites, the steps required to upload are 
 7. Select Validate to check for any major problems
 
     [[images/Screen Shot 2016-05-10 at 15.02.59.png]]
-8. Assuming validation is successful, select the 'Upload to App Store…' button and choose 'The University of Edinburgh' as above, then select 'Upload'
+8. Assuming validation is successful, select the 'Upload to App Store…' button and choose 'The University of Edinburgh' as above, then select 'Upload'. This step may take a little while.
 
     [[images/Screen Shot 2016-05-10 at 15.27.42.png]]
