@@ -20,3 +20,4 @@ If you have satisfied the above prerequisites, the steps required to upload are 
 4. Archive the project by selecting Product > Analyze 
  
    [[images/Screen Shot 2016-05-10 at 14.54.15.png]]
+5. The Organizer window should now appear.  If now select Window > Organizer.  The top entry in this window should be the most recent build. Highlight it and select 'Validate'
