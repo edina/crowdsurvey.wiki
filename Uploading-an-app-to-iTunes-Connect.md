@@ -32,6 +32,3 @@ If you have satisfied the above prerequisites, the steps required to upload are 
 8. Assuming validation is successful, select the 'Upload to App Store…' button and choose 'The University of Edinburgh' as above, then select 'Upload'. This step may take a little while.
 
     [[images/Screen Shot 2016-05-10 at 15.27.42.png]]
-9. Login to [iTunes Connect](https://itunesconnect.apple.com/itc/static/login), select 'My Apps' and find your app. Once on your app screen, select the 'Testflight' tab.
-
-    [[images/Screen Shot 2016-05-10 at 15.32.08.png]]
