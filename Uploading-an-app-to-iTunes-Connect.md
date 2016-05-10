@@ -12,7 +12,7 @@ If you have satisfied the above prerequisites, the steps required to upload are 
 1. Open your project in Xcode.  Note that if your project uses [CocoaPods](https://cocoapods.org/) (i.e you can see a Podfile in the project root) ensure you open ProjectName.xcworkspace rather than ProjectName.xcodeproj, otherwise Xcode won't pick up on any external dependencies installed with pod.
 2. Increment your build number and ensure you the team is set to be University of Edinburgh:
    
-    [[images/Screen Shot 2016-05-10 at 14.33.14.png]]
+    [[images/Screen Shot 2016-05-10 at 13.55.29.png]]
 
 3. Build the app on the attached physical device.  This step has be be performed on a physical device - emulators should not be used.  Click on the 'play' triangle as in the image below to build:
     
