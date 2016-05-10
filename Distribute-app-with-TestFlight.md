@@ -9,3 +9,6 @@ In order to distribute an app for TestFlight users to test, ensure you have comp
 3. Wait for the processing stage to complete
 
     [[images/Screen Shot 2016-05-10 at 15.48.22.png]]
+4. Select your uploaded build followed by 'Next'
+
+    [[images/Screen Shot 2016-05-10 at 16.03.29.png]]
