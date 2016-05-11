@@ -12,9 +12,10 @@ This tutorial presumes you have:
 
 - Go to the Apple Developer Portal [https://developer.apple.com]
 - Select 'Account' from the navigation bar
+  ![](edina/crowdsurvey/wiki/images/setup/01.png)
 - Login to your developer account
 - Select 'Certificates, Identifiers & Profiles'
-- Form the left hand navigation select 'App IDs' from the 'Identifiers' section
+- From the left hand navigation select 'App IDs' from the 'Identifiers' section
 - Click on the '+' button to bring up the 'Register iOS App IDs' screen
 - Fill in the 'Registering an App ID form'
     - Name: what the name of your app is to be
