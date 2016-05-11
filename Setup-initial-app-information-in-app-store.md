@@ -14,7 +14,7 @@ This tutorial presumes you have:
 - Select 'Account' from the navigation bar
   ![](/edina/crowdsurvey/wiki/images/setup/01.png)
 - Login to your developer account
-- Select 'Certificates, Identifiers & Profiles'
+- Select 'Certificates, Identifiers & Profiles'  
   ![](/edina/crowdsurvey/wiki/images/setup/02.png)
 - From the left hand navigation select 'App IDs' from the 'Identifiers' section
   ![](/edina/crowdsurvey/wiki/images/setup/03.png)
@@ -38,10 +38,8 @@ This tutorial presumes you have:
   ![](/edina/crowdsurvey/wiki/images/setup/07.png)
 - The screen that loads displays a grid off all of your organisations apps. We want to create a new one so click on the '+' icon in the navigation bar.
   ![](/edina/crowdsurvey/wiki/images/setup/08.png)
-
 - A drop down list should appear. Select 'New App'
   ![](/edina/crowdsurvey/wiki/images/setup/09.png)
-
 - The 'New App' form overlay should be displayed, fill it in then click on the 'Create' button
     - Platform: iOS
     - Name: the name you want your app to display in the App Store
