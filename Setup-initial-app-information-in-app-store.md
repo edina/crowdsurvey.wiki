@@ -10,13 +10,13 @@ This tutorial presumes you have:
 
 ## Create app id record
 
-- Go to the Apple Developer Portal [https://developer.apple.com]
-- Select 'Account' from the navigation bar
+1. Go to the Apple Developer Portal [https://developer.apple.com]
+1. Select 'Account' from the navigation bar
   ![](/edina/crowdsurvey/wiki/images/setup/01.png)
-- Login to your developer account
-- Select 'Certificates, Identifiers & Profiles'
+1. Login to your developer account
+1. Select 'Certificates, Identifiers & Profiles'
   ![](/edina/crowdsurvey/wiki/images/setup/02.png)
-- From the left hand navigation select 'App IDs' from the 'Identifiers' section
+1. From the left hand navigation select 'App IDs' from the 'Identifiers' section
   ![](/edina/crowdsurvey/wiki/images/setup/03.png)
 - Click on the '+' button to bring up the 'Register iOS App IDs' screen
   ![](/edina/crowdsurvey/wiki/images/setup/04.png)
