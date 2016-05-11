@@ -17,7 +17,7 @@ In order to distribute an app for TestFlight users to test, ensure you have comp
     [[images/Screen Shot 2016-05-10 at 16.09.10.png]]
 6. Enter your contact details on the next screen and a demo username/password if you app requires one.
 7. Add any further notes on the next screen and select whether you have made significant changes from the previous build.
-8. Select whether you've made any changes to Encryption features (generally no), then submit.  
+8. Select whether you've made any changes to Encryption features (generally no), then submit.
 9. On completion of these steps you should receive an email telling you if your build has been approved or rejected. If rejected, try to fix the problem and repeat the above steps.  If approved, go back to the TestFlight page for your app on the iTunes Connect website. You should see that your build is now 'Ready to test'
 
     [[images/Screen Shot 2016-05-11 at 12.34.25.png]]
