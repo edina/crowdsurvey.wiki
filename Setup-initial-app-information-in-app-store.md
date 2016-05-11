@@ -34,7 +34,7 @@ This tutorial presumes you have:
 ## Create new app record
 
 1. Log into iTunes Connect [http://itunesconnect.apple.com]
-- 
+- Select the 'My Apps' link
   ![](/edina/crowdsurvey/wiki/images/setup/07.png)
 - 
   ![](/edina/crowdsurvey/wiki/images/setup/08.png)
