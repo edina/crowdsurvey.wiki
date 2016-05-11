@@ -36,11 +36,16 @@ This tutorial presumes you have:
 1. Log into iTunes Connect [http://itunesconnect.apple.com]
 - Select the 'My Apps' link
   ![](/edina/crowdsurvey/wiki/images/setup/07.png)
-- 
+- The screen that loads displays a grid off all of your organisations apps. We want to create a new one so click on the '+' icon in the navigation bar.
   ![](/edina/crowdsurvey/wiki/images/setup/08.png)
-- 
+- A drop down list should appear. Select 'New App'
   ![](/edina/crowdsurvey/wiki/images/setup/09.png)
-- 
+- The 'New App' form overlay should be displayed, fill it in
+    - Platform: iOS
+    - Name: the name you want your app to display in the App Store
+    - Primary Language: select 'English (UK)'
+    - Bundle ID: select the bundle ID you created in the 'Create app id record' part of this tutorial
+    - SKU: just make this the same as your Bundle ID
   ![](/edina/crowdsurvey/wiki/images/setup/10.png)
 - 
   ![](/edina/crowdsurvey/wiki/images/setup/11.png)
