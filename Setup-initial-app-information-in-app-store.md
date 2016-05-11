@@ -12,7 +12,7 @@ This tutorial presumes you have:
 
 - Go to the Apple Developer Portal [https://developer.apple.com]
 - Select 'Account' from the navigation bar
-  ![](edina/crowdsurvey/wiki/images/setup/01.png)
+  ![](/edina/crowdsurvey/wiki/images/setup/01.png)
 - Login to your developer account
 - Select 'Certificates, Identifiers & Profiles'
 - From the left hand navigation select 'App IDs' from the 'Identifiers' section
