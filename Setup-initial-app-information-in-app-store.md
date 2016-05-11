@@ -8,11 +8,23 @@ This tutorial presumes you have:
 
 # Create new app record in the app store
 
-## Create app bundle id
+## Create app id record
 
-Log into the Apple Developer Portal [http://developer.apple.com]
+- Go to the Apple Developer Portal [https://developer.apple.com]
+- Select 'Account' from the navigation bar
+- Login to your developer account
+- Select 'Certificates, Identifiers & Profiles'
+- Form the left hand navigation select 'App IDs' from the 'Identifiers' section
+- Click on the '+' button to bring up the 'Register iOS App IDs' screen
+- Fill in the 'Registering an App ID form'
+    - Name: what the name of your app is to be
+    - Prefix value: change this to the Team ID
+    - Bundle ID: a reverse-domain name style string, i.e uk.ac.edina.AppName
+    - Select any app services you want to enable for the app
+- Click the 'Continue' button and you will be shown a summary of your submitted information
+- If everything seems ok, click 'Register' to complete the app id registration otherwise click 'Back' and ammend your submission
+- Finally you'll be displayed a confirmation screen to let you know the app id has been registered, click 'Done' to dismiss this
 
 ## Create new app record
 
 Log into iTunes Connect [http://itunesconnect.apple.com]
-
