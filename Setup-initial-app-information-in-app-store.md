@@ -8,4 +8,4 @@ This tutorial presumes you have:
 
 # Create new app record in the app store
 
-Log into the iTunes Connect
+Log into the iTunes Connect http://itunesconnect.apple.com
