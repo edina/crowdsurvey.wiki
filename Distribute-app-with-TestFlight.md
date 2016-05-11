@@ -15,3 +15,6 @@ In order to distribute an app for TestFlight users to test, ensure you have comp
 5. Input a description of the features you wish users to test and select 'Next'
 
     [[images/Screen Shot 2016-05-10 at 16.09.10.png]]
+6. Enter your contact details on the next screen and a demo username/password if you app requires one.
+7. Add any further notes on the next screen and select whether you have made significant changes from the previous build.
+8. Select whether you've made any changes to Encryption features (generally no), then submit.  You should receive an email telling you if you build has been submitted successfully or not.
