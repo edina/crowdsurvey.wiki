@@ -51,7 +51,7 @@ This tutorial presumes you have:
   ![](/edina/crowdsurvey/wiki/images/setup/11.png)
 - Change the localisation of your app to be 'English (U.K.)'
   ![](/edina/crowdsurvey/wiki/images/setup/12.png)
-- Add in EDINA's privacy policy url
+- Add in EDINA's privacy policy url  
   ![](/edina/crowdsurvey/wiki/images/setup/13.png)
 - Change the 'Primary Language' to 'English (U.K.)'
   ![](/edina/crowdsurvey/wiki/images/setup/14.png)
