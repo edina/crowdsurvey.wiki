@@ -4,3 +4,4 @@
 * [Stanford Swift Course Videos](https://www.youtube.com/playlist?list=PLxwBNxx9j4PW4sY-wwBwQos3G6Kn3x6xP) 
 * [Stanford Objective C Course Videos](https://www.youtube.com/watch?v=ZqKbN_C4Yvg&list=PLNwoDw5jkUUZNLM62lsrTHbYPo7ew2SR0) 
 * [Apple Developer Videos](https://developer.apple.com/videos/) 
+* [The Swift Book](https://itunes.apple.com/gb/book/swift-programming-language/id881256329?mt=11)
