@@ -21,6 +21,10 @@ In order to distribute an app for TestFlight users to test, ensure you have comp
 9. On completion of these steps you should receive an email telling you if your build has been approved or rejected. If rejected, try to fix the problem and repeat the above steps.  If approved, go back to the TestFlight page for your app on the iTunes Connect website. You should see that your build is now 'Ready to test'
 
     [[images/Screen Shot 2016-05-11 at 12.34.25.png]]
-10. Select 'Ready to test', then select the build number.
+10. Select 'Ready to test', then click on the build number.
 
     [[images/Screen Shot 2016-05-11 at 12.43.51.png]]
+11. You will be asked if you are sure you want to test this build.
+12. You will be directed to a page with info about this build
+
+    [[images/Screen Shot 2016-05-11 at 12.46.55.png]]
