@@ -15,9 +15,13 @@ This tutorial presumes you have:
   ![](/edina/crowdsurvey/wiki/images/setup/01.png)
 - Login to your developer account
 - Select 'Certificates, Identifiers & Profiles'
+  ![](/edina/crowdsurvey/wiki/images/setup/02.png)
 - From the left hand navigation select 'App IDs' from the 'Identifiers' section
+  ![](/edina/crowdsurvey/wiki/images/setup/03.png)
 - Click on the '+' button to bring up the 'Register iOS App IDs' screen
+  ![](/edina/crowdsurvey/wiki/images/setup/04.png)
 - Fill in the 'Registering an App ID form'
+  ![](/edina/crowdsurvey/wiki/images/setup/05.png)
     - Name: what the name of your app is to be
     - Prefix value: change this to the Team ID
     - Bundle ID: a reverse-domain name style string, i.e uk.ac.edina.AppName
@@ -25,6 +29,7 @@ This tutorial presumes you have:
 - Click the 'Continue' button and you will be shown a summary of your submitted information
 - If everything seems ok, click 'Register' to complete the app id registration otherwise click 'Back' and ammend your submission
 - Finally you'll be displayed a confirmation screen to let you know the app id has been registered, click 'Done' to dismiss this
+  ![](/edina/crowdsurvey/wiki/images/setup/07.png)
 
 ## Create new app record
 
