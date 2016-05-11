@@ -40,14 +40,14 @@ This tutorial presumes you have:
   ![](/edina/crowdsurvey/wiki/images/setup/08.png)
 - A drop down list should appear. Select 'New App'
   ![](/edina/crowdsurvey/wiki/images/setup/09.png)
-- The 'New App' form overlay should be displayed, fill it in
+- The 'New App' form overlay should be displayed, fill it in then click on the 'Create' button
     - Platform: iOS
     - Name: the name you want your app to display in the App Store
     - Primary Language: select 'English (UK)'
     - Bundle ID: select the bundle ID you created in the 'Create app id record' part of this tutorial
     - SKU: just make this the same as your Bundle ID
   ![](/edina/crowdsurvey/wiki/images/setup/10.png)
-- 
+- You'll now be taken to the dashboard page for your new app. First we need to add some information to the 'App Information' section (this should already be selected)
   ![](/edina/crowdsurvey/wiki/images/setup/11.png)
 - 
   ![](/edina/crowdsurvey/wiki/images/setup/12.png)
