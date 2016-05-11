@@ -47,19 +47,19 @@ This tutorial presumes you have:
     - Bundle ID: select the bundle ID you created in the 'Create app id record' part of this tutorial
     - SKU: just make this the same as your Bundle ID
   ![](/edina/crowdsurvey/wiki/images/setup/10.png)
-- You'll now be taken to the dashboard page for your new app. First we need to add some information to the 'App Information' section (this should already be selected)
+- You'll now be taken to the dashboard page for your new app. First we need to add some information to the 'App Information' section (this should already be selected). Most of this form will have been pre-populated with information you have already supplied.
   ![](/edina/crowdsurvey/wiki/images/setup/11.png)
-- 
+- Change the localisation of your app to be 'English (U.K.)'
   ![](/edina/crowdsurvey/wiki/images/setup/12.png)
-- 
+- Add in EDINA's privacy policy url
   ![](/edina/crowdsurvey/wiki/images/setup/13.png)
-- 
+- Change the 'Primary Language' to 'English (U.K.)'
   ![](/edina/crowdsurvey/wiki/images/setup/14.png)
-- 
+- Select primary and secondary App Store categories you would like the app to appear under
   ![](/edina/crowdsurvey/wiki/images/setup/15.png)
-- 
+- Once you are happy with the 'App Information' click on the 'Save' button.
   ![](/edina/crowdsurvey/wiki/images/setup/16.png)
-- 
+- Now we need to set the price of our app. Select 'Pricing and Availability' from the side navigation.
   ![](/edina/crowdsurvey/wiki/images/setup/17.png)
-- 
+- From the 'Pricing and Availability' page choose a 'Price' you want the app to be and then click 'Save' 
   ![](/edina/crowdsurvey/wiki/images/setup/18.png)
