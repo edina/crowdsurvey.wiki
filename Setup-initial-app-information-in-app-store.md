@@ -33,4 +33,28 @@ This tutorial presumes you have:
 
 ## Create new app record
 
-Log into iTunes Connect [http://itunesconnect.apple.com]
+1. Log into iTunes Connect [http://itunesconnect.apple.com]
+- 
+  ![](/edina/crowdsurvey/wiki/images/setup/07.png)
+- 
+  ![](/edina/crowdsurvey/wiki/images/setup/08.png)
+- 
+  ![](/edina/crowdsurvey/wiki/images/setup/09.png)
+- 
+  ![](/edina/crowdsurvey/wiki/images/setup/10.png)
+- 
+  ![](/edina/crowdsurvey/wiki/images/setup/11.png)
+- 
+  ![](/edina/crowdsurvey/wiki/images/setup/12.png)
+- 
+  ![](/edina/crowdsurvey/wiki/images/setup/13.png)
+- 
+  ![](/edina/crowdsurvey/wiki/images/setup/14.png)
+- 
+  ![](/edina/crowdsurvey/wiki/images/setup/15.png)
+- 
+  ![](/edina/crowdsurvey/wiki/images/setup/16.png)
+- 
+  ![](/edina/crowdsurvey/wiki/images/setup/17.png)
+- 
+  ![](/edina/crowdsurvey/wiki/images/setup/18.png)
