@@ -8,4 +8,11 @@ This tutorial presumes you have:
 
 # Create new app record in the app store
 
-Log into the iTunes Connect http://itunesconnect.apple.com
+## Create app bundle id
+
+Log into the Apple Developer Portal [http://developer.apple.com]
+
+## Create new app record
+
+Log into iTunes Connect [http://itunesconnect.apple.com]
+
