@@ -25,6 +25,10 @@ In order to distribute an app for TestFlight users to test, ensure you have comp
 
     [[images/Screen Shot 2016-05-11 at 12.43.51.png]]
 11. You will be asked if you are sure you want to test this build.
-12. You will be directed to a page with info about this build
+12. You will be directed to a page with info about this build.  Modify anything that's required and select 'Save'
 
     [[images/Screen Shot 2016-05-11 at 12.46.55.png]]
+13. Go back to 'TestFlight' > 'External Testing' where you should see your new build is 'Testing'
+
+    [[images/Screen Shot 2016-05-11 at 12.51.30.png]]
+
