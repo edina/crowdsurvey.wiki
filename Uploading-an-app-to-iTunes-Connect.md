@@ -17,7 +17,7 @@ If you have satisfied the above prerequisites, the steps required to upload are 
 3. Build the app on the attached physical device.  This step has be be performed on an unlocked physical device - emulators should not be used.  Click on the 'play' triangle as in the image below to build:
     
    [[images/Screen Shot 2016-05-10 at 13.55.29.png]]  
-4. Archive the project by selecting Product > Analyze 
+4. Archive the project by selecting Product > Archive 
  
    [[images/Screen Shot 2016-05-10 at 14.54.15.png]]
 5. The Organizer window should now appear.  If now select Window > Organizer.  The top entry in this window should be the most recent build. Highlight it and select 'Validate'
